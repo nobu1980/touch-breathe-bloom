@@ -1,0 +1,1 @@
+{"dependencies":{"@smartspectra/node-sdk":"3.5.0"},"description":"A night sea that blooms with your breathing and pulse (Presage SmartSpectra SDK).","engines":{"node":">=20"},"name":"touch-breathe-bloom","private":true,"scripts":{"start":"node server.cjs","test":"node test-ws.cjs"},"version":"0.2.0"}
